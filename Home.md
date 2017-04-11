@@ -32,4 +32,4 @@ The IDE would be Visual Studio 2015 that enables to connect to the database (ADO
 	● Repair Service Management: Repair history of each vehicle.
 
 3.Data design
-...![](D:\C#\GroupProject\dataimg.jpg)
+![](OmegaC/dataimg.jpg)
