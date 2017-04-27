@@ -1,6 +1,6 @@
 Welcome to the OmegaC wiki!
 
-Our team member design data base for create an application.
+I designed data base for create an application.
 The application helps employees who work at car deal shop to manage information about cars.
 
 Application details,
@@ -16,8 +16,8 @@ The IDE would be Visual Studio 2015 that enables to connect to the database (ADO
 2.Functional Requirements
 
 
-● System Management: Query any data in the database and navigate to each 
-				    subordinate system menus.
+        ● System Management: Query any data in the database and navigate to each 
+		             subordinate system menus.
 
 	● Vehicle Management: Add, delete, search and update vehicle record.
 
