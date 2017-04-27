@@ -16,7 +16,7 @@ The IDE would be Visual Studio 2015 that enables to connect to the database (ADO
 2.Functional Requirements
 
 
-        ● System Management: Query any data in the database and navigate to each subordinate system menus.
+     ● System Management: Query any data in the database and navigate to each subordinate system menus.
 
 	● Vehicle Management: Add, delete, search and update vehicle record.
 
