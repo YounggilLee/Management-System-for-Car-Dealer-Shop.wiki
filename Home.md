@@ -6,6 +6,7 @@ The application helps employees who work at car deal shop to manage information 
 Application details,
  
 1.Project Overview
+
        The project is to develop an application that keeps tracking records of cars in car selling shop. 
 The inventory record will be updated when the company purchases and sells cars. 
 The application will also track car records of repair assuming that the dealer runs repair business as well.
